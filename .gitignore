@@ -1,0 +1,31 @@
+# API Keys — never commit these
+.env
+*.env
+config.py
+
+# Generated resumes — personal data
+Automated/
+jobs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Logs
+*.log
